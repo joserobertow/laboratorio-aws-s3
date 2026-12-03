@@ -138,6 +138,21 @@ Ao concluir o laboratório, vale remover os recursos criados para evitar custos 
 - Excluir as regras de ciclo de vida, se necessário.
 - Excluir os buckets principal e de logs.
 
-## Licença
+## Estrutura do repositório
 
-Este projeto está licenciado sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE).
+```text
+.
+├── README.md
+├── LICENSE
+├── .gitignore
+└── images/
+    ├── arquitetura-s3.svg
+    ├── buckets-criados.png
+    ├── versionamento-ativado.png
+    ├── log-acesso-ativado.png
+    └── regra-ciclo-vida.png
+```
+
+## Créditos
+
+Atividade prática realizada como parte do meu aprendizado na **Escola da Nuvem**. Este repositório é um registro pessoal de estudo, escrito com minhas próprias palavras.
