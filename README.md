@@ -69,7 +69,7 @@ Você é responsável pela gestão de armazenamento na nuvem de uma empresa. A m
    - **Transição de versões atuais de objetos entre classes de armazenamento**.
    - **Expirar versões atuais de objetos**.
 5. Confirmar o reconhecimento do custo de transição por solicitação.
-6. Configurar a transição para **Glacier Instant Retrieval** após **30 dias**.
+6. Configurar a transição para **Glacier Flexible Retrieval** após **30 dias** (classe usada no laboratório).
 7. Configurar a expiração para **31 dias** (um dia após a transição).
 8. Revisar e clicar em **Criar regra**.
 
