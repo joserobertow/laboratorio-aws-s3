@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, sans-serif">
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <text x="600" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#111827">Arquitetura — Amazon S3 Básico, Avançado e Acesso a Logs</text>
+  <text x="600" y="76" text-anchor="middle" font-size="16" fill="#4b5563">Diagrama original: bucket principal, versionamento, ciclo de vida, URL pré-assinada e logs</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#374151" />
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#059669" />
+    </marker>
+  </defs>
+
+  <!-- User -->
+  <rect x="30" y="245" width="190" height="120" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="125" y="285" text-anchor="middle" font-size="22" font-weight="700" fill="#1d4ed8">Usuário</text>
+  <text x="125" y="313" text-anchor="middle" font-size="14" fill="#374151">Console AWS</text>
+  <text x="125" y="333" text-anchor="middle" font-size="14" fill="#374151">Upload / gestão</text>
+
+  <!-- Main bucket -->
+  <rect x="300" y="150" width="330" height="310" rx="16" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="465" y="192" text-anchor="middle" font-size="24" font-weight="700" fill="#c2410c">Bucket principal</text>
+  <text x="465" y="220" text-anchor="middle" font-size="14" fill="#374151">bucket-&lt;nome&gt;-&lt;numero&gt;</text>
+
+  <rect x="325" y="242" width="280" height="42" rx="8" fill="#ffffff" stroke="#fdba74"/>
+  <text x="465" y="268" text-anchor="middle" font-size="14" fill="#374151">Versionamento (v1, v2...)</text>
+
+  <rect x="325" y="294" width="280" height="42" rx="8" fill="#ffffff" stroke="#fdba74"/>
+  <text x="465" y="320" text-anchor="middle" font-size="14" fill="#374151">Ciclo de vida: Glacier + expiração</text>
+
+  <rect x="325" y="346" width="280" height="42" rx="8" fill="#ffffff" stroke="#fdba74"/>
+  <text x="465" y="372" text-anchor="middle" font-size="14" fill="#374151">URL pré-assinada (expira)</text>
+
+  <rect x="325" y="398" width="280" height="42" rx="8" fill="#ffffff" stroke="#16a34a"/>
+  <text x="465" y="424" text-anchor="middle" font-size="14" fill="#15803d">SSE-S3 + bloqueio de acesso público</text>
+
+  <!-- Logs bucket -->
+  <rect x="760" y="150" width="310" height="210" rx="16" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="915" y="192" text-anchor="middle" font-size="24" font-weight="700" fill="#6d28d9">Bucket de logs</text>
+  <text x="915" y="220" text-anchor="middle" font-size="14" fill="#374151">s3-access-logs-&lt;nome&gt;</text>
+  <text x="915" y="262" text-anchor="middle" font-size="15" fill="#374151">Registro em log de acesso</text>
+  <text x="915" y="286" text-anchor="middle" font-size="15" fill="#374151">ao servidor habilitado</text>
+  <text x="915" y="322" text-anchor="middle" font-size="13" fill="#6b7280">Entrega eventual: ~1 a 2 horas</text>
+
+  <!-- External user -->
+  <rect x="760" y="430" width="310" height="110" rx="16" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="915" y="470" text-anchor="middle" font-size="20" font-weight="700" fill="#047857">Usuário externo</text>
+  <text x="915" y="498" text-anchor="middle" font-size="14" fill="#374151">Acessa via URL pré-assinada</text>
+  <text x="915" y="520" text-anchor="middle" font-size="14" fill="#374151">sem credenciais AWS</text>
+
+  <!-- Arrows -->
+  <line x1="220" y1="305" x2="300" y2="305" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="260" y="292" text-anchor="middle" font-size="13" fill="#374151">1. Upload</text>
+
+  <line x1="630" y1="255" x2="760" y2="255" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="695" y="242" text-anchor="middle" font-size="13" fill="#374151">2. Logs</text>
+
+  <line x1="630" y1="390" x2="760" y2="470" stroke="#059669" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <text x="672" y="438" font-size="13" fill="#047857">3. URL</text>
+</svg>
