@@ -156,3 +156,7 @@ Ao concluir o laboratório, vale remover os recursos criados para evitar custos 
 ## Créditos
 
 Atividade prática realizada como parte do meu aprendizado na **Escola da Nuvem**. Este repositório é um registro pessoal de estudo, escrito com minhas próprias palavras.
+
+---
+
+**Data da atividade:** 01 de outubro de 2026.
